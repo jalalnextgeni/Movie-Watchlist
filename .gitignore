@@ -1,0 +1,61 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage / testing
+coverage/
+.nyc_output/
+
+# Build output
+dist/
+build/
+
+# Cache
+.cache/
+.eslintcache
+
+# Optional npm cache directory
+.npm/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Mac/Linux temp files
+*.tmp
+*.temp
+
+# TypeScript (if used)
+*.tsbuildinfo
+
+# Prisma (if used)
+prisma/migrations/
+
+# Docker (optional)
+docker-data/
